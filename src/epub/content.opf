@@ -31,21 +31,21 @@
 		<dc:title id="title">Germinal</dc:title>
 		<meta property="file-as" refines="#title">Germinal</meta>
 		<dc:subject id="subject-1">Coal miners--Fiction</dc:subject>
-		<dc:subject id="subject-2">Coal mines and mining--Fiction</dc:subject>
-		<dc:subject id="subject-3">Political fiction</dc:subject>
-		<dc:subject id="subject-4">Strikes and lockouts--Fiction</dc:subject>
-		<dc:subject id="subject-5">Labor disputes--Fiction</dc:subject>
-		<dc:subject id="subject-6">France, Northern--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008101149</meta>
+		<dc:subject id="subject-2">Coal mines and mining--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008100844</meta>
+		<dc:subject id="subject-3">Political fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85104355</meta>
+		<dc:subject id="subject-4">Strikes and lockouts--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008111652</meta>
+		<dc:subject id="subject-5">Labor disputes--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
+		<dc:subject id="subject-6">France, Northern--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
